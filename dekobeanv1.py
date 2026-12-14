@@ -39,6 +39,7 @@ COLOR_BUTTON_TEXT = '#FFFFFF'
 COLOR_BUTTON_BORDER = '#FF0000'
 COLOR_ERROR_BORDER = '#FF0000'
 COLOR_CREDIT_TEXT = '#FF3333'
+APP_IMAGE_URL = 'https://i.ibb.co/4wFzb2sS/Screenshot-2026-11-10-170716.png'
 USER_AGENTS = [
     'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.6422.142 Safari/537.36',
     'Mozilla/5.0 (Macintosh; Intel Mac OS X 14_5_0) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.6422.142 Safari/537.36',
@@ -51,7 +52,7 @@ PROXY_APIS = [
     'https://api.proxyscrape.com/v2/?request=getproxies&protocol=http&timeout=10000&country=all',
     'https://openproxy.space/list/http',
     'https://proxylist.geonode.com/api/proxy-list?limit=50&page=1&sort_by=lastChecked&sort_type=desc',
-    'https://www.proxy-list.download/api/v1/get?type=http',
+    'https:/!/www.proxy-list.download/api/v1/get?type=http',
     'http://pubproxy.com/api/proxy?limit=5&format=json&type=http',
     'https://api.getproxylist.com/v1/proxy/random?type=http',
     'https://proxy11.com/api/proxy-list?type=http',
