@@ -39,7 +39,6 @@ COLOR_BUTTON_TEXT = '#FFFFFF'
 COLOR_BUTTON_BORDER = '#FF0000'
 COLOR_ERROR_BORDER = '#FF0000'
 COLOR_CREDIT_TEXT = '#FF3333'
-APP_IMAGE_URL = 'https://h.top4top.io/p_4000mvr2s1.png'
 USER_AGENTS = [
     'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.6422.142 Safari/537.36',
     'Mozilla/5.0 (Macintosh; Intel Mac OS X 14_5_0) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.6422.142 Safari/537.36',
